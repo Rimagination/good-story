@@ -15,6 +15,12 @@
   <a href="#zh-cn">中文</a> | <a href="#english">English</a> | <a href="#references--参考文献">References</a>
 </p>
 
+**从一组结果到一篇论文，先看图表能支持哪条主线。** 给 Good Story 一页结果或几张图，它会梳理核心发现、证据缺口和叙述顺序。
+
+**Scientific writing from results and figures.** Give the agent a draft or a set of figures. It helps identify the central claim, order the evidence and flag conclusions that go beyond the data.
+
+[改稿前后 / Before and after](examples/before-after.md) · [不同学科的案例 / Field examples](examples/field-mini-cases.md)
+
 <a id="zh-cn"></a>
 
 ## 中文

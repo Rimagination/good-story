@@ -1,3 +1,10 @@
+<p align="center">
+<picture>
+  <source srcset="assets/good-story-integrated-banner-1280.webp" type="image/webp">
+  <img src="assets/good-story-integrated-banner-1280.png" alt="Good Story hero" width="920" decoding="async">
+</picture>
+</p>
+
 # Good Story
 
 [简体中文](./README.md) · **English**
@@ -5,11 +12,6 @@
 **Scientific writing from results and figures.** Give the agent a draft or a set of figures. It helps identify the central claim, order the evidence and flag conclusions that go beyond the data.
 
 [Quick start](#quick-start) · [Examples](#examples) · [Limits](#limits) · [References](#references)
-
-<picture>
-  <source srcset="assets/good-story-integrated-banner-1280.webp" type="image/webp">
-  <img src="assets/good-story-integrated-banner-1280.png" alt="Good Story hero" width="1280" decoding="async">
-</picture>
 
 <p align="center">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-1F5E4A?style=for-the-badge">

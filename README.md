@@ -1,3 +1,10 @@
+<p align="center">
+<picture>
+  <source srcset="assets/good-story-integrated-banner-1280.webp" type="image/webp">
+  <img src="assets/good-story-integrated-banner-1280.png" alt="Good Story hero" width="920" decoding="async">
+</picture>
+</p>
+
 # Good Story
 
 **简体中文** · [English](./README.en.md)
@@ -9,11 +16,6 @@
 **从一组结果到一篇论文，先看图表能支持哪条主线。** 给 Good Story 一页结果或几张图，它会梳理核心发现、证据缺口和叙述顺序。
 
 [快速开始](#快速开始) · [使用案例](#使用案例) · [能力边界](#能力边界) · [参考文献](#参考文献)
-
-<picture>
-  <source srcset="assets/good-story-integrated-banner-1280.webp" type="image/webp">
-  <img src="assets/good-story-integrated-banner-1280.png" alt="Good Story hero" width="1280" decoding="async">
-</picture>
 
 <p align="center">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-1F5E4A?style=for-the-badge">

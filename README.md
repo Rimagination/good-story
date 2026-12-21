@@ -5,6 +5,8 @@
 </picture>
 </p>
 
+<div align="center">
+
 # Good Story
 
 **简体中文** · [English](./README.en.md)
@@ -13,7 +15,8 @@
 
 <a id="中文"></a>
 
-**从一组结果到一篇论文，先看图表能支持哪条主线。** 给 Good Story 一页结果或几张图，它会梳理核心发现、证据缺口和叙述顺序。
+**从一组结果到一篇论文，先看图表能支持哪条主线。**<br>
+给 Good Story 一页结果或几张图，它会梳理核心发现、证据缺口和叙述顺序。
 
 [快速开始](#快速开始) · [使用案例](#使用案例) · [能力边界](#能力边界) · [参考文献](#参考文献)
 
@@ -22,6 +25,8 @@
   <img alt="Hosts Codex and Claude Code" src="https://img.shields.io/badge/Hosts-Codex%20%7C%20Claude%20Code-D9A441?style=for-the-badge">
   <img alt="Status Mature" src="https://img.shields.io/badge/Status-Mature-6B8F71?style=for-the-badge">
 </p>
+
+</div>
 
 ## 从图表到论文主线
 

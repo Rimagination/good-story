@@ -5,11 +5,14 @@
 </picture>
 </p>
 
+<div align="center">
+
 # Good Story
 
 [简体中文](./README.md) · **English**
 
-**Scientific writing from results and figures.** Give the agent a draft or a set of figures. It helps identify the central claim, order the evidence and flag conclusions that go beyond the data.
+**Scientific writing from results and figures.**<br>
+Give the agent a draft or a set of figures. It helps identify the central claim, order the evidence and flag conclusions that go beyond the data.
 
 [Quick start](#quick-start) · [Examples](#examples) · [Limits](#limits) · [References](#references)
 
@@ -18,6 +21,8 @@
   <img alt="Hosts Codex and Claude Code" src="https://img.shields.io/badge/Hosts-Codex%20%7C%20Claude%20Code-D9A441?style=for-the-badge">
   <img alt="Status Mature" src="https://img.shields.io/badge/Status-Mature-6B8F71?style=for-the-badge">
 </p>
+
+</div>
 
 ## From Figures to a Central Claim
 
